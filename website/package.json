@@ -3,9 +3,9 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "start": "vite --host",
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "start": "node init && vite --host",
+    "dev": "node init && vite",
+    "build": "node init && tsc && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
